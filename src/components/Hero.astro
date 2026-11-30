@@ -1,6 +1,4 @@
 ---
-import fs from 'node:fs';
-import path from 'node:path';
 import { portfolio } from '../data/portfolio';
 import { formatPortfolioDate } from '../utils/date';
 import CopyEmail from './CopyEmail.astro';
@@ -10,8 +8,6 @@ const {
   monthYear: buildMonthYear,
   isoMonth: buildIsoMonth,
 } = formatPortfolioDate();
-
-const resumeExists = fs.existsSync(path.join(process.cwd(), 'public/resume.pdf'));
 ---
 
 <section
@@ -43,11 +39,6 @@ const resumeExists = fs.existsSync(path.join(process.cwd(), 'public/resume.pdf')
             <span class="sr-only"> (opens in a new tab)</span>
           </a>
         ))}
-        {resumeExists && (
-          <a href="/resume.pdf" class="link-inline">
-            Resume (PDF)
-          </a>
-        )}
       </div>
     </div>
 

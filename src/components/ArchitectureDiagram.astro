@@ -172,6 +172,9 @@ const renderedEdges = diagram.edges.flatMap((edge) => {
           'group block w-full rounded-[24px] bg-surface p-5 text-left transition-colors duration-150 hover:bg-rule/45 active:opacity-85 sm:p-8 md:p-12';
 
         svg.removeAttribute('aria-describedby');
+        svg.removeAttribute('role');
+        svg.removeAttribute('aria-label');
+        svg.setAttribute('aria-hidden', 'true');
 
         const label = document.createElement('span');
         label.className =
@@ -180,8 +183,14 @@ const renderedEdges = diagram.edges.flatMap((edge) => {
 
         button.append(svg, label);
         button.addEventListener('click', async () => {
-          const { openDiagramModal } = await import('../scripts/diagram-modal');
-          openDiagramModal(figure);
+          if (button.dataset.opening) return;
+          button.dataset.opening = '1';
+          try {
+            const { openDiagramModal } = await import('../scripts/diagram-modal');
+            openDiagramModal(figure);
+          } finally {
+            delete button.dataset.opening;
+          }
         });
         host.replaceWith(button);
       } else if (!interactive && host.tagName === 'BUTTON') {
@@ -191,6 +200,9 @@ const renderedEdges = diagram.edges.flatMap((edge) => {
         const wrapper = document.createElement('div');
         wrapper.dataset.diagramHost = '';
         wrapper.className = 'rounded-[24px] bg-surface p-5 sm:p-8 md:p-12';
+        svg.removeAttribute('aria-hidden');
+        svg.setAttribute('role', 'img');
+        svg.setAttribute('aria-label', title);
         if (descId) svg.setAttribute('aria-describedby', descId);
         wrapper.append(svg);
         host.replaceWith(wrapper);

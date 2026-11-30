@@ -826,7 +826,7 @@ describe('Browser verification against built dist/', () => {
     // Architecture SVG labels non-overlapping and inside bounds
     const diagramOverlaps = await page.evaluate(() => {
       const issues: string[] = [];
-      for (const svg of document.querySelectorAll('svg[role="img"]')) {
+      for (const svg of document.querySelectorAll('figure svg.diagram-svg')) {
         const svgRect = svg.getBoundingClientRect();
         const texts = Array.from(svg.querySelectorAll('text')).map((el) => ({
           text: el.textContent?.trim() ?? '',

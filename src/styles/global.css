@@ -189,6 +189,10 @@
     @apply inline-flex min-h-[44px] items-center text-ink-inverse underline decoration-ink-inverse-muted/60 underline-offset-4 transition-colors duration-150 hover:text-ink-inverse-muted active:opacity-75;
   }
 
+  .link-inline-muted {
+    @apply inline-flex min-h-[44px] items-center text-sm text-ink-secondary underline decoration-ink-secondary/60 underline-offset-4 transition-colors duration-150 hover:text-ink active:opacity-75;
+  }
+
   .btn-outline {
     @apply inline-flex min-h-[44px] items-center border border-ink-secondary px-5 text-sm text-ink transition-colors duration-150 hover:border-ink hover:bg-ink hover:text-ink-inverse active:opacity-75;
   }
@@ -506,7 +510,6 @@
   .nav-full {
     display: flex;
     flex-wrap: wrap;
-    flex-wrap: balance;
     column-gap: 1.25rem;
     row-gap: 0;
     list-style: none;
@@ -649,7 +652,7 @@
       overflow-y: auto;
     }
 
-    .nav-links:is(:popover-open, .\:popover-open) {
+    .nav-links:popover-open {
       display: grid;
       grid-template-columns: 1fr 1fr;
     }

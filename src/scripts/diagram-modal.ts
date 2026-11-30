@@ -52,7 +52,7 @@ function createModal(figure: HTMLElement): ModalState | null {
   if (descId) dialog.setAttribute('aria-describedby', descId);
   dialog.setAttribute('closedby', 'any');
 
-  const heading = document.createElement('h2');
+  const heading = document.createElement('h1');
   heading.id = titleId;
   heading.className = 'sr-only';
   heading.textContent = title;

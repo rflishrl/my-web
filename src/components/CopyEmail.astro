@@ -40,7 +40,7 @@ const { email, label = 'Copy email', inverse = false } = Astro.props;
   const showStatus = (btn: HTMLButtonElement, statusEl: HTMLElement, text: string): void => {
     // Append a non-breaking space when repeating so VoiceOver re-announces identical statuses.
     const nextMessage = text === lastAnnouncement ? `${text}\u00A0` : text;
-    lastAnnouncement = text;
+    lastAnnouncement = nextMessage;
     statusEl.textContent = '';
     statusEl.classList.remove('opacity-0');
     statusEl.classList.add('opacity-100');

@@ -64,6 +64,7 @@ const jsonLdHtml = !noindex
 const speculationRulesHtml = JSON.stringify({
   prerender: [
     {
+      tag: 'portfolio-navigation',
       where: {
         and: [{ href_matches: '/*' }, { not: { selector_matches: "[href*='#']" } }],
       },

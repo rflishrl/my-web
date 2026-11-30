@@ -8,7 +8,7 @@ const featuredCountLabel = String(featuredProjects.length).padStart(2, '0');
 const totalProjects = portfolio.projects.length;
 ---
 
-<section id="projects" class="py-16 sm:py-24 md:py-36">
+<section id="projects" tabindex="-1" class="py-16 sm:py-24 md:py-36">
   <div class="container-editorial">
     <RunningHeader right={`01 — ${featuredCountLabel} Selected Works`} />
     <h2 id="projects-heading" class="sr-only">
