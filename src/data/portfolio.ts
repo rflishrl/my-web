@@ -115,9 +115,9 @@ export const portfolio: PortfolioData = {
       period: 'Oct 2025 — Dec 2025',
       location: 'Surabaya, East Java, Indonesia',
       bullets: [
-        'Built responsive UI components and cross-page flows for muatmuat Plus (Domestic and International) in Next.js, TypeScript, and Tailwind CSS to match the company design system.',
-        'Used Cursor in daily development to help the frontend team ship UI pages and RESTful API integrations (product listings, order management, and subscriptions) faster with clean code.',
-        'Wrote automated end-to-end tests in Playwright and Katalon Studio to catch regressions across key user flows before release.',
+        'Developed responsive UI components and cross-page flows across 8 modules for muatmuat Plus, a domestic and international B2B logistics marketplace, aligned with the company design system.',
+        'Accelerated frontend delivery of product, order, and subscription pages with REST API integrations via AI workflows in Cursor.',
+        'Automated end-to-end regression test suites in Playwright and Katalon Studio across core transaction flows prior to release.',
       ],
     },
     {
@@ -126,8 +126,8 @@ export const portfolio: PortfolioData = {
       period: 'May 2025 — Jul 2025',
       location: 'South Jakarta, Jakarta, Indonesia',
       bullets: [
-        'Installed and configured enterprise Trend Micro security products for client environments with zero post-install defects, and worked with the presales team on technical architecture proposals.',
-        'Resolved 40+ L1 and L2 support escalations and cut average incident resolution time (MTTR) by ~25% through root-cause analysis and internal documentation.',
+        'Deployed and configured Trend Micro Deep Security across enterprise banking and corporate client environments with 0 post-install defects, collaborating with presales teams on architecture proposals.',
+        'Resolved 40+ L1 and L2 support escalations, reducing MTTR by 25% through root-cause analysis and internal runbooks.',
       ],
     },
     {
@@ -136,10 +136,10 @@ export const portfolio: PortfolioData = {
       period: 'Nov 2024 — May 2025',
       location: 'West Jakarta, Jakarta, Indonesia',
       bullets: [
-        'Built the hybrid retrieval layer for a production RAG system using vector search, keyword search, metadata filtering, and access controls so answers stay grounded in accurate context.',
-        'Built and deployed multi-agent chatbot workflows with LangChain, LangGraph, Flowise, Ollama, and DeepSeek.',
-        'Set up document preprocessing pipelines (layout processing, text normalization, metadata extraction, and semantic chunking) to turn semi-structured files into searchable RAG data.',
-        'Built Knowledge APIs for AI agents to consume and ran containerized deployments on AWS EC2 with 99.5%+ uptime.',
+        'Architected a hybrid retrieval layer combining vector search, keyword search, metadata filtering, and access controls for an internal R&D RAG platform powering downstream AI products.',
+        'Built multi-agent chatbot workflows in LangChain, LangGraph, Flowise, Ollama, and DeepSeek for reusable R&D prototypes.',
+        'Implemented document preprocessing pipelines (layout parsing, text normalization, metadata extraction, semantic chunking) converting semi-structured files into searchable RAG indices.',
+        'Delivered containerized Knowledge APIs on AWS EC2 with 99.5%+ uptime for AI agent consumption.',
       ],
     },
     {
@@ -148,10 +148,9 @@ export const portfolio: PortfolioData = {
       period: 'Nov 2023 — Apr 2024',
       location: 'Malang, East Java, Indonesia',
       bullets: [
-        'Led the backend team for the RT Online app and structured the Laravel (PHP) codebase around the MVC pattern to separate request handling from application logic.',
-        'Designed and documented RESTful APIs for Flutter mobile clients with consistent contracts and reliable payload handling.',
-        'Normalized MySQL schemas and tuned composite indexes and SQL queries to remove bottlenecks, speed up queries, and cut API response latency.',
-        'Turned UI/UX mockups into reusable Angular components and wired them to the backend.',
+        'Designed MVC backend architecture and documented RESTful APIs in Laravel (PHP) as sole backend developer supporting 4 Flutter mobile engineers on RT Online, a residential community management app.',
+        'Optimized MySQL schemas, composite indexes, and SQL queries to cut API latency across resident and billing modules.',
+        'Translated UI/UX mockups into reusable Angular components integrated with backend REST endpoints for admin dashboards.',
       ],
     },
   ],
