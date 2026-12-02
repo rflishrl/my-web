@@ -166,7 +166,7 @@ export const portfolio: PortfolioData = {
       period: 'Jul 2021 — Jun 2024',
       gpa: 'GPA: 87.52 / 100.00',
       honors: [
-        'Finalist, Moklet Idea Challenge (2023)',
+        'Finalist Moklet Idea Challenge (2023)',
         'Top 10 Playbox Startup Competition (2021)',
       ],
     },
